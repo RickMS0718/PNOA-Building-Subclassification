@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# LiDAR files
+*.las
+*.laz
+
+# Models
+*.pkl
+
+# Compressed files
+*.zip
+
+# Temporary files
+*.tmp
+*.log
